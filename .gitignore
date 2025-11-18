@@ -1,0 +1,51 @@
+# Sensitive Files - NEVER COMMIT THESE
+*.json
+!metadata.json
+!package.json
+!package-lock.json
+!tsconfig.json
+!Cargo.lock
+
+# Specifically exclude keypairs
+*-keypair.json
+keyGcZ7*.json
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Anchor
+.anchor
+target/
+test-ledger/
+.DS_Store
+
+# Rust
+**/*.rs.bk
+Cargo.lock
+
+# IDL and Types (optional - uncomment if you want to commit these)
+# target/idl/
+# target/types/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
